@@ -1,0 +1,19 @@
+package Java_03_Loop;
+
+import java.util.Scanner;
+
+public class Table
+{
+    public static void main(String[] args)
+    {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Learn table");
+        System.out.print("Enter number: ");
+        int n = sc.nextInt();
+        int i;
+        for (i = 1;  i <= 10; i++)
+        {
+            System.out.println(n+" x " +i +" = "+n*i);
+        }
+    }
+}
